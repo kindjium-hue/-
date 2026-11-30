@@ -168,7 +168,7 @@ def s1_hook(base, d, t, dur):
         d.rounded_rectangle([x0, 1104, x0 + tw * p, 1116], radius=6, fill=rgba(MINT, 210))
 
     a4, _ = rise(t, 2.1, 0.5, 0)
-    text(d, (W / 2, 1270), "1년을 갈라놓은 건 머리가 아니었습니다", font(F_REG, 40), DIM, a4 * 0.9)
+    text(d, (W / 2, 1270), "같이 시작한 두 아이, 1년 뒤 이야기", font(F_REG, 40), DIM, a4 * 0.9)
 
 
 def s2_cards(base, d, t, dur):
@@ -257,9 +257,9 @@ def s5_head(base, d, t, dur):
         d.line([(x0 - 14, 856), (x0 - 14 + (tw + 28) * p, 856)], fill=rgba(CORAL, 240), width=9)
 
     a4, dy4 = rise(t, 1.85, 0.55, 40)
-    text(d, (W / 2, 1200 + dy4), "아니요.", font(F_REG, 60), MUTED, a4)
+    text(d, (W / 2, 1200 + dy4), "제가 옆에서 본 건", font(F_REG, 60), MUTED, a4)
     a5, dy5 = rise(t, 2.15, 0.6, 46)
-    text(d, (W / 2, 1330 + dy5), "태도입니다.", font(F_BOLD, 124), AMBER, a5)
+    text(d, (W / 2, 1330 + dy5), "태도였습니다.", font(F_BOLD, 124), AMBER, a5)
 
 
 def s6_a(base, d, t, dur):
@@ -291,7 +291,7 @@ def s7_b(base, d, t, dur):
     chip(d, W / 2, 400, "1년째 제자리인 아이", CORAL, ac, 40)
 
     lines = [
-        ("\"에이, 나만 못해.\"", 0.45),
+        ("\"에잉~ 나만 못해.\"", 0.45),
         ("\"못 풀어요.\"", 1.30),
         ("\"읽기도 싫어요.\"", 2.15),
     ]
@@ -317,7 +317,7 @@ def s8_result(base, d, t, dur):
     a, dy = rise(t, 0.1, 0.55, 40)
     text(d, (W / 2, 520 + dy), "미안하지만,", font(F_REG, 56), MUTED, a)
     a2, dy2 = rise(t, 0.45, 0.6, 46)
-    text(d, (W / 2, 650 + dy2), "결과는 뻔합니다.", font(F_BOLD, 104), WHITE, a2)
+    text(d, (W / 2, 650 + dy2), "결과는 뻔하죠?", font(F_BOLD, 104), WHITE, a2)
     p = eo(seg(t, 1.0, 0.5))
     if p > 0:
         d.rounded_rectangle([W / 2 - 280 * p, 730, W / 2 + 280 * p, 736], radius=3,
@@ -330,19 +330,17 @@ def s8_result(base, d, t, dur):
 
 def s9_end(base, d, t, dur):
     a, dy = rise(t, 0.1, 0.55, 34)
-    text(d, (W / 2, 640 + dy), "실력의 차이는\n머리에서 시작되지 않습니다",
-         font(F_REG, 56), MUTED, a)
+    text(d, (W / 2, 640 + dy), "아이가", font(F_REG, 56), MUTED, a)
+    a2, dy2 = rise(t, 0.45, 0.55, 40)
+    text(d, (W / 2, 770 + dy2), "\"못 해요\"부터 말한다면", font(F_BOLD, 76), CORAL, a2)
 
-    a2, dy2 = rise(t, 0.75, 0.55, 40)
-    text(d, (W / 2, 970 + dy2), "\"해볼게요\"", font(F_BOLD, 104), MINT, a2)
-    a3, dy3 = rise(t, 1.1, 0.55, 40)
-    text(d, (W / 2, 1110 + dy3), "\"못 해요\"", font(F_BOLD, 104), CORAL, a3)
-
-    a4, dy4 = rise(t, 1.6, 0.6, 34)
-    text(d, (W / 2, 1300 + dy4), "그 한마디에서 갈립니다.", font(F_BOLD, 66), WHITE, a4)
+    a3, dy3 = rise(t, 1.2, 0.55, 40)
+    text(d, (W / 2, 1000 + dy3), "오늘은 한 문제만", font(F_BOLD, 100), WHITE, a3)
+    a4, dy4 = rise(t, 1.55, 0.55, 40)
+    text(d, (W / 2, 1140 + dy4), "같이 읽어 보세요", font(F_BOLD, 100), MINT, a4)
 
     a5, _ = rise(t, 2.3, 0.6, 0)
-    chip(d, W / 2, 1520, "오늘은 한 문제, 읽는 것부터", AMBER, a5, 40)
+    chip(d, W / 2, 1400, "푸는 건 그다음입니다", AMBER, a5, 40)
 
 
 SCENES = [
